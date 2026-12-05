@@ -1,3 +1,7 @@
+
+
+
+
 # Deskrune
 
 Рабочий стол на [Quickshell](https://quickshell.org) + Hyprland в стилистике DELTARUNE: бар в виде панели
