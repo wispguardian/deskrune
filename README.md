@@ -1,12 +1,11 @@
-
-
-
-
 # Deskrune
 
 Рабочий стол на [Quickshell](https://quickshell.org) + Hyprland в стилистике DELTARUNE: бар в виде панели
 партии, меню питания с «Friend», переключатель рабочих столов в виде стены телевизоров, уведомления с выбором
 как в диалогах игры и визуализатор звука из слитых палочек с единым белым контуром.
+
+
+https://github.com/user-attachments/assets/2c8b3b89-1c90-4ef7-ac3d-a5d20ebb0b50
 
 > Неофициальный фанатский проект. Не связан с Тоби Фоксом и Fangamer. Игровые ресурсы (картинки, звуки,
 > шрифт, персонажи) принадлежат их авторам и в лицензию кода не входят. Если правообладатель попросит
@@ -102,6 +101,45 @@ bind = SUPER, Backspace,    exec, qs -c deskrune ipc call notifychoice cancel
 ```
 
 Клавиши подбери под себя. Привязки выше только пример.
+
+## Anyrun (запуск приложений)
+
+Для запуска приложений используется [Anyrun](https://github.com/anyrun-org/anyrun), лёгкий лаунчер для
+Wayland. Его внешний вид настраивается обычным CSS, поэтому тема Deskrune для него лежит отдельно
+в папке `anyrun/`:
+
+```
+anyrun/
+├── config.ron   # положение окна, список плагинов
+└── style.css    # оформление в стиле DELTARUNE
+```
+
+### Установка anyrun темы
+
+https://github.com/user-attachments/assets/4c57039e-ea7a-4a9a-8623-f9ce0c557427
+
+
+
+Сам Anyrun ставится из репозитория твоего дистрибутива или через `cargo`, подробности в его
+[README](https://github.com/anyrun-org/anyrun). Начиная с версии 25.12.0 ему также нужен `anyrun-provider`,
+без него лаунчер не работает. Плагины (например, `applications`) лежат в `~/.config/anyrun/plugins/`.
+
+Подключи тему Deskrune ссылками, тогда она будет обновляться вместе с репозиторием:
+
+```sh
+mkdir -p ~/.config/anyrun
+ln -sf ~/.config/quickshell/deskrune/anyrun/config.ron ~/.config/anyrun/config.ron
+ln -sf ~/.config/quickshell/deskrune/anyrun/style.css  ~/.config/anyrun/style.css
+```
+
+Если у тебя уже есть свой `~/.config/anyrun/config.ron`, не перезаписывай его, а скопируй из моего файла
+только нужное (обычно это положение окна и список плагинов).
+
+Клавиша для запуска в `hyprland.conf`:
+
+```
+bind = SUPER, Space, exec, anyrun
+```
 
 ## Кнопка режима питания (необязательно)
 
