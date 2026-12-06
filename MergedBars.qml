@@ -4,7 +4,7 @@ Item {
     id: root
 
     property var levels: []
-    property int barCount: 150
+    property int barCount: 86
 
     property bool showLeft: true
     property bool showRight: true
@@ -16,7 +16,7 @@ Item {
 
     property real barHeight: 18
     property real minWidth: 10
-    property real border: 4
+    property real border: 3
     property real radius: barHeight
 
     // Если cava выдаёт мало кадров и движение дёрганое, поставь true
