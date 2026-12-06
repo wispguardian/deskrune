@@ -193,7 +193,7 @@ ShellRoot {
 
         color: "transparent"
         flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint
-        visible: true
+        visible: false
 
         Item {
             id: introInput
