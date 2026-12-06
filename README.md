@@ -116,10 +116,6 @@ anyrun/
 
 ### Установка anyrun темы
 
-https://github.com/user-attachments/assets/4c57039e-ea7a-4a9a-8623-f9ce0c557427
-
-
-
 Сам Anyrun ставится из репозитория твоего дистрибутива или через `cargo`, подробности в его
 [README](https://github.com/anyrun-org/anyrun). Начиная с версии 25.12.0 ему также нужен `anyrun-provider`,
 без него лаунчер не работает. Плагины (например, `applications`) лежат в `~/.config/anyrun/plugins/`.
