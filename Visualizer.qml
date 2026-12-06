@@ -31,7 +31,7 @@ PanelWindow {
     WlrLayershell.layer: WlrLayer.Bottom
     WlrLayershell.namespace: "deskrune-visualizer"
 
-    property int barCount: 150
+    property int barCount: 86
     property int sideWidth: 450
 
     property real maxLevel: 1
